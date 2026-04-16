@@ -1,0 +1,20 @@
+﻿<Window x:Class="YakovlevLanguageSchool.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:YakovlevLanguageSchool"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="1400" FontFamily="Comic Sans MS">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <TextBlock Background="#FFE7FABF"></TextBlock>
+        <TextBlock Text="Языковая школа" FontSize="36" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
+        <Image Source="/image/school_logo.png" Margin="10" VerticalAlignment="Center" HorizontalAlignment="Left" />
+        <Button Name="GoBackButton" HorizontalAlignment="Right" Margin="0,0,15,0" VerticalAlignment="Center" Content="Назад" Visibility="Collapsed" Click="GoBackButton_Click"></Button>
+        <Frame Name="MainFrame" Grid.Row="1" ContentRendered="MainFrameContentRendered" NavigationUIVisibility="Hidden"></Frame>
+    </Grid>
+</Window>

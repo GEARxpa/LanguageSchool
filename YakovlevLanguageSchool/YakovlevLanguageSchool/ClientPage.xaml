@@ -1,0 +1,123 @@
+﻿<Page x:Class="YakovlevLanguageSchool.ClientPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:YakovlevLanguageSchool"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="1400" FontFamily="Comic Sans MS"
+      Title="ClientPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="35"></RowDefinition>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Margin="5" HorizontalAlignment="Center">
+            <WrapPanel>
+                <TextBlock Text="Поиск:" FontSize="20"></TextBlock>
+                <TextBox TextChanged="SearchTextChanged" Name="TBoxSearch" FontSize="20" Width="300"></TextBox>
+                <TextBlock Margin="20,0,0,0" Text="Фильтрация" FontSize="20"></TextBlock>
+                <ComboBox Name="Filt" SelectionChanged="FiltSelectionChanged" Width="auto" FontSize="20">
+                    <TextBlock>Все</TextBlock>
+                    <TextBlock>Мужской пол</TextBlock>
+                    <TextBlock>Женский пол</TextBlock>
+                </ComboBox>
+                <TextBlock Margin="20,0,0,0" Text="Сортировка" FontSize="20"></TextBlock>
+                <ComboBox Name="Sort" SelectionChanged="SortSelectionChanged" Width="auto" FontSize="20">
+                    <TextBlock>Нет</TextBlock>
+                    <TextBlock>По фамилии от А до Я</TextBlock>
+                    <TextBlock>По дате последнего посещения</TextBlock>
+                    <TextBlock>По количеству посещений</TextBlock>
+                </ComboBox>
+            </WrapPanel>
+        </StackPanel>
+        <ListView Grid.Row="1" Name="ClientsListView">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="200"></RowDefinition>
+                            <RowDefinition Height="*"></RowDefinition>
+                            <RowDefinition Height="*"></RowDefinition>
+                            <RowDefinition Height="*"></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="200"></ColumnDefinition>
+                            <ColumnDefinition Width="1000"></ColumnDefinition>
+                            <ColumnDefinition Width="100"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Image Width="200" Grid.Column="0" Grid.Row="0" Stretch="UniformToFill" HorizontalAlignment="Left" Margin="5">
+                            <Image.Source>
+                                <Binding Path="PhotoPath">
+                                    <Binding.TargetNullValue>
+                                        <ImageSource>image/school_logo.png</ImageSource>
+                                    </Binding.TargetNullValue>
+                                </Binding>
+                            </Image.Source>
+                        </Image>
+                        <StackPanel Grid.Column="1">
+                            <WrapPanel Grid.Row="0">
+                                <TextBlock Text="{Binding ID, StringFormat='ID = 0'}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" | " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding FirstName}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding LastName}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding Patronymic}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" | " FontSize="20"></TextBlock>
+                                <TextBlock Text="Пол - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding Gender.Name}" FontSize="20"></TextBlock>
+                            </WrapPanel>
+                            <WrapPanel Grid.Row="1">
+                                <TextBlock Text="Дата рождения - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding ShortBirthday}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" | " FontSize="20"></TextBlock>
+                                <TextBlock Text="Дата регистрации - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding ShortRegistrationDate}" FontSize="20"></TextBlock>
+                            </WrapPanel>
+                            <WrapPanel Grid.Row="2">
+                                <TextBlock Text="Телефон - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding Phone}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" | " FontSize="20"></TextBlock>
+                                <TextBlock Text="Почта - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding Email}" FontSize="20"></TextBlock>
+                            </WrapPanel>
+                            <WrapPanel Grid.Row="3">
+                                <TextBlock Text="Дата последнего посещения - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding LastVisitDate}" FontSize="20"></TextBlock>
+                                <TextBlock Text=" | " FontSize="20"></TextBlock>
+                                <TextBlock Text="Кол-во посещений - " FontSize="20"></TextBlock>
+                                <TextBlock Text="{Binding ClientService.Count}" FontSize="20"></TextBlock>
+                            </WrapPanel>
+                            <Button Grid.Row="0" Content="Удалить" Grid.Column="2" Margin="10" HorizontalAlignment="Right" Click="DeleteButtonClick"></Button>
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,20,0">
+            <TextBlock Text="Выводить по " FontSize="20"></TextBlock>
+            <ComboBox Name="PageSizeComboBox" Margin="2" FontSize="20" Width="100" SelectionChanged="PageSizeComboBox_SelectionChanged">
+                <ComboBoxItem>10</ComboBoxItem>
+                <ComboBoxItem>50</ComboBoxItem>
+                <ComboBoxItem>200</ComboBoxItem>
+                <ComboBoxItem>Всё</ComboBoxItem>
+            </ComboBox>
+            <TextBlock Text=" | " FontSize="20"></TextBlock>
+            <TextBlock Name="Count" FontSize="20"></TextBlock>
+            <TextBlock Name="AllClients" FontSize="20"></TextBlock>
+            <TextBlock Text=" | " FontSize="20"></TextBlock>
+            <Button Margin="0,0,10,0" Name="LeftButton" Content="&lt;" Width="20" FontSize="14" Height="20" Click="LeftButtonClick"></Button>
+            <ListBox MouseUp="PageListBoxMouseUp" FontSize="20" Name="PageListBox">
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal"></WrapPanel>
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+            </ListBox>
+            <Button Margin="10,0,0,0" Name="RightButton" Content="&gt;" Width="20" FontSize="14" Height="20" Click="RightButtonClick"></Button>
+        </StackPanel>
+    </Grid>
+</Page>

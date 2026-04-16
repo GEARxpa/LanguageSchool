@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\yakovlevlanguageschool\\clientpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|solutionrelative:yakovlevlanguageschool\\clientpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|c:\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u043E\u0433\u0440\\\u044F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u044F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u044F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\yakovlevlanguageschool\\yakovlevlanguageschool\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|solutionrelative:yakovlevlanguageschool\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|c:\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u043E\u0433\u0440\\\u044F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u044F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u044F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\yakovlevlanguageschool\\yakovlevlanguageschool\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|solutionrelative:yakovlevlanguageschool\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\yakovlevlanguageschool\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|solutionrelative:yakovlevlanguageschool\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\yakovlevlanguageschool\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F590ED-B1E1-488C-AD5A-6BE3B3022ACC}|YakovlevLanguageSchool\\YakovlevLanguageSchool.csproj|solutionrelative:yakovlevlanguageschool\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "YakovlevLanguageSchool\\ClientPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\ClientPage.xaml",
+              "RelativeToolTip": "YakovlevLanguageSchool\\ClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T11:35:09.188Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\Client.cs",
+              "RelativeDocumentMoniker": "YakovlevLanguageSchool\\Client.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\Client.cs",
+              "RelativeToolTip": "YakovlevLanguageSchool\\Client.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwB4AAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:46:06.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "YakovlevLanguageSchool\\ClientPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\ClientPage.xaml.cs*",
+              "RelativeToolTip": "YakovlevLanguageSchool\\ClientPage.xaml.cs*",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAwHoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:48:51.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "YakovlevLanguageSchool\\MainWindow.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\MainWindow.xaml",
+              "RelativeToolTip": "YakovlevLanguageSchool\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T11:20:20.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "YakovlevLanguageSchool\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\\u042F\u0437\u044B\u043A\u043E\u0432\u0430\u044F \u0448\u043A\u043E\u043B\u0430\\YakovlevLanguageSchool\\YakovlevLanguageSchool\\MainWindow.xaml.cs",
+              "RelativeToolTip": "YakovlevLanguageSchool\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:20:20.144Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
